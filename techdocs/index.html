@@ -6,30 +6,51 @@
 <title>TechDocs — Lemma AI</title>
 <meta name="description" content="Lemma AI 技术文档。">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#08080A">
 <link rel="icon" type="image/png" href="../assets/logos/lemma-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/lemma-web.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/lemma-v2.css">
 </head>
 <body>
 
-<header class="nav">
-  <div class="nav__in">
-    <a class="brand" href="/">
-      <img class="brand__mark" src="../assets/logos/lemma-mark.png" alt="Lemma" width="18" height="18">
-      Lemma
+<header class="site-nav">
+  <div class="site-nav__in">
+    <a class="brand" href="../" aria-label="Lemma AI 首页">
+      <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true">
+        <path d="M 16 90 L 64 10"/><path d="M 16 90 L 90 90"/>
+      </svg>
+      Lemma AI
     </a>
-    <nav class="nav__links" aria-label="主导航">
-      <a class="lang" href="/">首页</a>
-    </nav>
+    <div class="nav-actions" style="margin-left:auto">
+      <a class="btn btn--ghost btn--sm" href="../">← 返回首页</a>
+    </div>
   </div>
 </header>
 
-<main id="main">
-  <!-- TODO: 技术文档内容待填充 -->
+<main class="doc" id="main">
+  <div class="wrap wrap--narrow">
+    <div class="doc__head">
+      <p class="eyebrow">TechDocs</p>
+      <h1>技术文档</h1>
+      <p>Lemma AI 的工程文档、接口说明与架构笔记。内容整理中。</p>
+    </div>
+    <p style="color:var(--fg-3);font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase">
+      Coming soon · 待填充
+    </p>
+  </div>
 </main>
 
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="site-foot__base" style="margin:0;border-top:0;padding-top:0">
+      <span>© 2026 Lemma AI</span>
+      <a href="../" style="color:var(--fg-4)">← lemma-ai-projects.github.io</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/lemma-v2.js" defer></script>
 </body>
 </html>

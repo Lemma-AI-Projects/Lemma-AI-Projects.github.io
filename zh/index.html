@@ -3,255 +3,297 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lemma AI — 面向终生学习者的学习平台</title>
-<meta name="description" content="Lemma AI 是一个面向终生学习者的学习平台。我们把 AI 当作手段而非目的，确保用户自己输出完整的思维链条。">
-<meta name="theme-color" content="#FFFFFF">
-<meta property="og:title" content="Lemma AI — 面向终生学习者的学习平台">
-<meta property="og:description" content="驰骋千里，世界尽在脚下，这里是 Lemma">
-<meta property="og:image" content="/assets/logos/lemma-mark.png">
+<title>Lemma AI — 为全年龄段打造的 AI Native 学习引擎</title>
+<meta name="description" content="Lemma AI 是为全年龄段而打造的 AI Native 学习引擎。留下一个问题，合上电脑，几个小时后交给你一份可以直接批注的完整研究——过程可溯源，智能体常驻云端，网页、手机、桌面同步。">
+<meta name="theme-color" content="#08080A">
 <link rel="canonical" href="https://lemma-ai-projects.github.io/zh/">
 <link rel="alternate" hreflang="en" href="https://lemma-ai-projects.github.io/">
 <link rel="alternate" hreflang="zh-CN" href="https://lemma-ai-projects.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://lemma-ai-projects.github.io/">
+<meta property="og:title" content="Lemma AI — 为全年龄段打造的 AI Native 学习引擎">
+<meta property="og:description" content="留下一个问题，合上电脑。几个小时后，交给你一份可以直接批注的完整研究。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://lemma-ai-projects.github.io/assets/logos/lemma-mark.png">
 <link rel="icon" type="image/png" href="../assets/logos/lemma-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/lemma-web.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..500&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/lemma-v2.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Lemma AI","url":"https://lemma-ai-projects.github.io/","logo":"https://lemma-ai-projects.github.io/assets/logos/lemma-mark.png","description":"面向终生学习者的学习平台","foundingDate":"2026","founders":[{"@type":"Person","name":"Ceaser Zhao"},{"@type":"Person","name":"Yikai Sun"}],"address":{"@type":"PostalAddress","addressLocality":"杭州","addressCountry":"CN"},"sameAs":["https://discord.gg/dCyxYCPng","https://github.com/Lemma-AI-Projects/lemma-ai","https://github.com/Oasis-AI-Lab"]}
+{"@context":"https://schema.org","@type":"Organization","name":"Lemma AI","url":"https://lemma-ai-projects.github.io/","logo":"https://lemma-ai-projects.github.io/assets/logos/lemma-mark.png","description":"为全年龄段打造的 AI Native 学习引擎","foundingDate":"2026","founders":[{"@type":"Person","name":"Ceaser Zhao"},{"@type":"Person","name":"Yikai Sun"}],"address":{"@type":"PostalAddress","addressLocality":"杭州","addressCountry":"CN"},"sameAs":["https://discord.gg/dCyxYCPng","https://github.com/Lemma-AI-Projects/lemma-ai","https://github.com/Oasis-AI-Lab"]}
 </script>
 </head>
 <body>
 
-<a class="skip" href="#idea">跳到正文</a>
+<a class="skip" href="#top">跳到正文</a>
 
-<header class="nav">
-  <div class="nav__in">
-    <a class="brand" href="#top">
-      <img class="brand__mark" src="../assets/logos/lemma-mark.png" alt="Lemma" width="18" height="18">
-      Lemma
+<!-- ── 导航 ────────────────────────────────────────────────────────── -->
+<header class="site-nav">
+  <div class="site-nav__in">
+    <a class="brand" href="#top" aria-label="Lemma AI 首页">
+      <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true">
+        <path d="M 16 90 L 64 10"/><path d="M 16 90 L 90 90"/>
+      </svg>
+      Lemma AI
     </a>
-    <nav class="nav__links" aria-label="主导航">
-      <a href="#idea">理念</a>
-      <a href="#building">产品</a>
-      <a href="#letter">创始人信</a>
-      <a href="#facts">关于</a>
-      <a href="#community">社区</a>
-<a class="lang" href="../" hreflang="en">EN</a>
-      <a class="nav__cta" href="#waitlist">申请早期访问</a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a class="nav-links__item" href="#built">平台</a>
+      <a class="nav-links__item" href="#space">学习空间</a>
+      <a class="nav-links__item" href="#philosophy">设计哲学</a>
+      <a class="nav-links__item" href="#letter">创始人来信</a>
     </nav>
+    <div class="nav-actions">
+      <a class="lang-switch" href="../" hreflang="en" lang="en">EN</a>
+      <a class="btn btn--ghost btn--sm" href="mailto:zhaoceaser@gmail.com?subject=Lemma%20登录">登录</a>
+      <a class="btn btn--solid btn--sm" href="#access">快速开始</a>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
-  <div class="stage">
-
-    <section class="hero" id="top">
-      <svg class="hero__mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" aria-hidden="true">
-        <path d="M 16 84 L 62 14"/>
-        <path d="M 60 84 L 84 84"/>
-      </svg>
-      <div class="wrap">
-        <h1 class="wordmark rise" style="animation-delay:.06s">Lemma</h1>
-        <p class="oneliner rise" style="animation-delay:.14s">
-          驰骋千里，<span class="mark">世界尽在脚下</span>，这里是 Lemma。
-        </p>
-        <div class="rise magnetic" style="animation-delay:.28s">
-          <a class="glassbtn glassbtn--lift" href="#waitlist">
-            <span class="glassbtn__title">申请早期访问</span>
-            <span class="glassbtn__circle" aria-hidden="true"></span>
-          </a>
-        </div>
-        <p class="hero__attr rise" style="animation-delay:.38s">面向终生学习者的学习平台</p>
+  <!-- ── 首屏 ──────────────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__in">
+      <h1 data-reveal style="--i:0">
+        <span class="hl">Lemma AI 是为全年龄段而打造的 <span class="line">AI Native 学习引擎</span></span>
+      </h1>
+      <div class="hero__cta" data-reveal style="--i:2">
+        <span class="magnetic"><a class="btn btn--solid" href="#access">快速开始</a></span>
+        <span class="magnetic"><a class="btn btn--ghost" href="#built">Lemma AI 展示案例 <span class="btn__arrow" aria-hidden="true">↗</span></a></span>
       </div>
-    </section>
-
-    <section class="sr mission isle grain" id="idea">
-      <div class="wrap">
-        <p class="k">我们的想法</p>
-        <h2>我们的使命是为人类的新纪元搭建学习基础设施</h2>
-        <p class="statement" style="font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.32;max-width:760px;font-weight:400;letter-spacing:-.015em">
-          我们正在搭建一个面向终生学习者的学习平台。我们将 <span class="mark">AI 作为手段而不是目的</span>，
-          确保用户可以自己输出完整的思维链条。
-        </p>
-        <p style="max-width:640px;margin:24px auto 0;color:var(--text);font-size:var(--fs-text);line-height:1.7">
-          我们秉持匠人精神，第一目的是为人类的 AI 教育发展做贡献，
-          让科技发展的红利真正融入用户的生活。
-        </p>
-        <p style="max-width:640px;margin:24px auto 0;color:var(--text);font-size:var(--fs-text);line-height:1.7">
-          AI 的确会改变教育，但那是从现在才开始的事情。
-        </p>
-      </div>
-    </section>
-
-  </div>
-
-    <section class="sr founders" id="founders">
-    <div class="founders__head">
-      <p class="k">Founders</p>
-      <h2>我们两个人</h2>
-    </div>
-    <div class="founders__list">
-
-      <div class="fpair">
-        <figure class="fpair__photo">
-          <img src="../assets/founders/founder-ceaser.jpg" alt="Ceaser Zhao，Lemma AI 联合创始人" loading="lazy" decoding="async" width="720" height="960">
-        </figure>
-        <div class="fpair__bio">
-          <p class="name">Ceaser Zhao</p>
-          <p class="role">联合创始人 · Lemma AI</p>
-          <p class="text">Oasis Company 与 OITS（Oasis Institute of Technology &amp; Science）创始人——两家开放组织，Lemma 早期很多想法在这里成型。他相信我们做这些事不是因为「没有退路」，而是因为这本就是我们一直的渴望。</p>
-          <div class="links">
-            <a href="https://github.com/Oasis-Company" target="_blank" rel="noopener">Oasis Company</a>
-            <a href="https://github.com/Oasis-Institute-of-Technology-Science" target="_blank" rel="noopener">OITS</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="fpair fpair--flip">
-        <div class="fpair__bio">
-          <p class="name">Yikai Sun</p>
-          <p class="role">创始人 · Lemma AI</p>
-          <p class="text">Lemma AI 创始人，Ceaser 的合伙人。2026 年杭州马拉松两人第一次线下见面，Lemma 从那次谈话里生长出来。</p>
-          <div class="links">
-            <a href="https://github.com/Oasis-AI-Lab" target="_blank" rel="noopener">Oasis AI Lab</a>
-          </div>
-        </div>
-        <figure class="fpair__photo">
-          <img src="../assets/founders/founder-yikai.jpg" alt="Yikai Sun，Lemma AI 创始人" loading="lazy" decoding="async" width="720" height="960">
-        </figure>
-      </div>
-
     </div>
   </section>
 
-  <section class="sr building" id="building" style="background:var(--surface-2)">
+  <!-- ── 院校条 ───────────────────────────────────────────────────── -->
+  <section class="trust" aria-label="学生协作者所在院校">
     <div class="wrap">
-      <p class="k" style="text-align:center">我们在建什么</p>
-      <h2 style="text-align:center">面向终生学习者的学习平台</h2>
-      <p class="intro">
-        三件事，构成我们和市面上所有工具的根本区别。
-      </p>
+      <div class="trust__head" data-reveal>
+        <span class="trust__label">学生协作者来自</span>
+        <span class="trust__rule" aria-hidden="true"></span>
+      </div>
+      <div class="mq" data-reveal style="--i:1">
+        <div class="mq__track">
+          <div class="mq__set">
+            <div class="mq__tile"><img src="../assets/logos/mit.svg" alt="麻省理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/ox.png" alt="牛津大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/cam.png" alt="剑桥大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/harv.png" alt="哈佛大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/stan.png" alt="斯坦福大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/berk.png" alt="加州大学伯克利分校" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/calt.png" alt="加州理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/eth.png" alt="苏黎世联邦理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/epfl.png" alt="洛桑联邦理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/ic.png" alt="帝国理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/ucl.png" alt="伦敦大学学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/thu.png" alt="清华大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/pku.png" alt="北京大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/nus.png" alt="新加坡国立大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/utokyo.png" alt="东京大学" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+          <div class="mq__set" aria-hidden="true">
+            <div class="mq__tile"><img src="../assets/logos/mit.svg" alt="麻省理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/ox.png" alt="牛津大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/cam.png" alt="剑桥大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/harv.png" alt="哈佛大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/stan.png" alt="斯坦福大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/berk.png" alt="加州大学伯克利分校" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/calt.png" alt="加州理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/eth.png" alt="苏黎世联邦理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/epfl.png" alt="洛桑联邦理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/ic.png" alt="帝国理工学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/ucl.png" alt="伦敦大学学院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/thu.png" alt="清华大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/pku.png" alt="北京大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/nus.png" alt="新加坡国立大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/utokyo.png" alt="东京大学" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+        </div>
+      </div>
+      <div class="mq mq--rev" data-reveal style="--i:2">
+        <div class="mq__track">
+          <div class="mq__set">
+            <div class="mq__tile"><img src="../assets/logos/uni/ntu.png" alt="南洋理工大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/uoft.png" alt="多伦多大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/mcgill.png" alt="麦吉尔大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/corn.png" alt="康奈尔大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/penn.png" alt="宾夕法尼亚大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/jhu.png" alt="约翰斯·霍普金斯大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/uchi.png" alt="芝加哥大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/melb.png" alt="墨尔本大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/syd.png" alt="悉尼大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/unsw.png" alt="新南威尔士大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/man.png" alt="曼彻斯特大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/edin.png" alt="爱丁堡大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/hku.png" alt="香港大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/kaist.png" alt="韩国科学技术院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/fudan.png" alt="复旦大学" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+          <div class="mq__set" aria-hidden="true">
+            <div class="mq__tile"><img src="../assets/logos/uni/ntu.png" alt="南洋理工大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/uoft.png" alt="多伦多大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/mcgill.png" alt="麦吉尔大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/corn.png" alt="康奈尔大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/penn.png" alt="宾夕法尼亚大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/jhu.png" alt="约翰斯·霍普金斯大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/uchi.png" alt="芝加哥大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/melb.png" alt="墨尔本大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/syd.png" alt="悉尼大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/unsw.png" alt="新南威尔士大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/man.png" alt="曼彻斯特大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/edin.png" alt="爱丁堡大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/hku.png" alt="香港大学" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/kaist.png" alt="韩国科学技术院" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="../assets/logos/uni/fudan.png" alt="复旦大学" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 01 为终身学习者而构建 ─────────────────────────────────────── -->
+  <section class="sec sec--panel" id="built">
+    <div class="wrap">
+      <div class="sec__head" data-reveal>
+        <h2>为终身学习者而构建</h2>
+        <p class="sec__lead">市面上这三件事全都做反了。这是我们换的做法。</p>
+      </div>
 
       <div class="trio">
-        <div class="paper tcard">
-          <div class="feature-icon">
-            <svg viewBox="0 0 150 120" fill="none" stroke="#0A0A0B" stroke-width="1.3" aria-hidden="true">
-              <circle cx="75" cy="22" r="9"/>
-              <circle cx="22" cy="62" r="6" fill="#0A0A0B" fill-opacity=".15" stroke="none"/>
-              <circle cx="128" cy="62" r="6" fill="#0A0A0B" fill-opacity=".15" stroke="none"/>
-              <circle cx="22" cy="98" r="6" fill="#0A0A0B" fill-opacity=".35" stroke="none"/>
-              <circle cx="128" cy="98" r="6" fill="#0A0A0B" fill-opacity=".35" stroke="none"/>
-              <circle cx="75" cy="56" r="7" fill="#0A0A0B" fill-opacity=".6" stroke="none"/>
-              <circle cx="75" cy="92" r="7" fill="#0A0A0B" stroke="none"/>
-              <path d="M75 31 L 75 49"/>
-              <path d="M75 63 L 75 85"/>
-              <path d="M27 65 L 68 58" stroke-dasharray="2 5"/>
-              <path d="M123 65 L 82 58" stroke-dasharray="2 5"/>
-              <path d="M28 92 L 68 91" stroke-dasharray="2 5"/>
-              <path d="M122 92 L 82 91" stroke-dasharray="2 5"/>
-            </svg>
+        <article class="tcard" data-reveal style="--i:0">
+          <h3>无人值守</h3>
+          <p>留下一个问题，合上电脑。几个小时后，交给你一份可以直接批注的完整研究。</p>
+          <div class="ph ph--blue" aria-hidden="true">
+            <span class="ph__tag"><b>任务过程</b>截图待补</span>
           </div>
-          <span class="tag">Closed Loop</span>
-          <div class="tflip"><span>学习</span><span class="tarrow">→</span><span>掌握</span></div>
-          <p>学习、复习、巩固、思考——完整的闭环让用户真正掌握任何一个学科。我们不会讨好用户，而是让用户自己输出完整的思维链条。学习是手段，不是目的。</p>
-        </div>
+        </article>
 
-        <div class="paper tcard">
-          <div class="feature-icon">
-            <svg viewBox="0 0 150 120" fill="none" stroke="#0A0A0B" stroke-width="1.3" aria-hidden="true">
-              <rect x="20" y="14" width="110" height="92" rx="6"/>
-              <line x1="20" y1="34" x2="130" y2="34"/>
-              <line x1="20" y1="54" x2="130" y2="54"/>
-              <line x1="20" y1="74" x2="130" y2="74"/>
-              <line x1="20" y1="94" x2="130" y2="94"/>
-              <circle cx="38" cy="24" r="3" fill="#0A0A0B" fill-opacity=".7" stroke="none"/>
-              <circle cx="52" cy="24" r="3" fill="#0A0A0B" fill-opacity=".25" stroke="none"/>
-              <circle cx="66" cy="24" r="3" fill="#0A0A0B" fill-opacity=".25" stroke="none"/>
-              <line x1="34" y1="44" x2="86" y2="44"/>
-              <line x1="34" y1="64" x2="106" y2="64"/>
-              <line x1="34" y1="84" x2="76" y2="84"/>
-              <path d="M88 102 L 110 92 L 88 84" fill="#0A0A0B" fill-opacity=".85" stroke="none"/>
-            </svg>
+        <article class="tcard" data-reveal style="--i:1">
+          <h3>可溯源的过程</h3>
+          <p>环境、命令、文件改动、文献检索，每个动作都在它发生的位置上；整轮工作随时重放。</p>
+          <div class="ph ph--brown" aria-hidden="true">
+            <span class="ph__tag"><b>执行记录</b>截图待补</span>
           </div>
-          <span class="tag">Your Space</span>
-          <div class="tflip"><span>资料</span><span class="tarrow">→</span><span>洞察</span></div>
-          <p>属于用户的学习空间。您可以把任何资料和计划存在这里，或是在画板上与 Agent 头脑风暴。随手写下的问题、笔记，都可能成为日后打开芝麻之门的钥匙。</p>
-        </div>
+        </article>
 
-        <div class="paper tcard">
-          <div class="feature-icon">
-            <svg viewBox="0 0 150 120" fill="none" stroke="#0A0A0B" stroke-width="1.3" aria-hidden="true">
-              <circle cx="75" cy="38" r="20"/>
-              <path d="M75 28 v-6 M75 48 v6 M55 38 h-6 M95 38 h6"/>
-              <circle cx="75" cy="38" r="9" fill="#0A0A0B" fill-opacity=".18" stroke="none"/>
-              <path d="M75 58 v18"/>
-              <rect x="62" y="76" width="26" height="22" rx="4" fill="#0A0A0B" fill-opacity=".08"/>
-              <line x1="68" y1="84" x2="82" y2="84"/>
-              <line x1="68" y1="90" x2="78" y2="90"/>
-              <path d="M40 100 C 40 84, 50 76, 62 76"/>
-              <path d="M110 100 C 110 84, 100 76, 88 76" />
-            </svg>
+        <article class="tcard" data-reveal style="--i:2">
+          <h3>常驻云端，三端同步</h3>
+          <p>智能体在独立云主机上工作，数小时不眠不休。网页、手机、桌面看到的是同一个任务、同一时刻的状态。</p>
+          <div class="ph ph--green" aria-hidden="true">
+            <span class="ph__tag"><b>三端同步</b>截图待补</span>
           </div>
-          <span class="tag">Mentor Agent</span>
-          <div class="tflip"><span>工具</span><span class="tarrow">→</span><span>导师</span></div>
-          <p>专属的导师型 Agent — Lemma Hermes。一直陪伴您，逐步引导您，让您和 Agent 共同完成对您自己的画像描述。遇到任何困难，Lemma Hermes 都会和您一起解决。</p>
-        </div>
-      </div>
-
-      <p style="text-align:center;margin:48px auto 0;font-size:13.5px;color:var(--mut);letter-spacing:.05em">
-        声明：代码已在 <a href="https://github.com/Lemma-AI-Projects/lemma-ai/tree/main" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">GitHub</a> 上开源
-      </p>
-    </div>
-  </section>
-
-  <section class="sr" id="letter" style="padding:var(--pad-compact) 0">
-    <div class="wrap" style="max-width:920px">
-      <p class="k" style="text-align:center">创始人来信</p>
-      <h2>一封来自 Ceaser 的信</h2>
-      <div class="sheet">
-        <p class="lede">Why Lemma?</p>
-
-        <p>市面上没有一款真正的 AI 学习工具，目前所有的工具都只是充满噱头的 AI 动物园狒狒观赏模拟器。他们用 AI 生成一堆 slop，再大张旗鼓地吹嘘。</p>
-
-        <p>现在的所有产品都是将能力上限绑定到底层模型开发周期，且上限极低的空壳子。他们宣称"事实证明，AI 能比人类老师教的更好"，企图用这个暗示让用户进行先入为主的判断，然后再用 AI 的生成能力生成他们所谓的"课程"。</p>
-
-        <p>我们需要先搞明白一件事——"AI + 学习"这个市场是如何出现的？它是一个延续性创新，还是一个类似从马车到福特汽车的开创式和破坏性的创新？事实上，当 2022 年末 ChatGPT 问世时，就有人觉得这个东西会改变整个教育行业。那为什么过了将近四年，依然没有一个海啸式的产品呢？</p>
-
-        <p>我们把视角拉回以前：一个产品的诞生需要基础设施的支撑，现在也一样。我们需要等待基础模型的能力和算力的成本到达一定的阈值。而现在，相关的研究已经为我们找到了新方向：AI 只是手段，不是目的。别的 AI 学习工具只是套了一层皮，而我们是要真正在 AI-native 设计哲学的赋能下，让 Lemma 的学习效果做到世界一流。</p>
-
-        <p>关于创始团队的两个人：我们（Ceaser Zhao 和 Yikai Sun）在杭州的马拉松第一次线下见面，我们很快就熟了，因为我们有非常多的共同点——并非单纯的兴趣爱好，而是心智模型、个人经历以及价值观。我们在回廊上谈论我们的人生故事，最艰难的阶段，以及做过的选择。我的合伙人觉得我们做这些事是因为没有退路，但我很清楚：这是错误的。我们之所以做这些，是因为这本就是我们一直的渴望，即使我们现在都痛苦不已。</p>
-
-        <p>我无法把希望寄托在命运和 Spotify 上。朦胧的 sweater weather 让人沉沦，Goo Goo Dolls 的扫弦每次都会穿过心里最深的防线。你会想起和朋友在山谷中畅想未来的美好往事，或是一个人走在金秋的街上——但当音乐停止，一切都会倒退回去。<em>我们必须行动。</em></p>
-
-        <p>于是我加入了 Lemma，仿佛是命运在召唤。这个项目我是如此喜欢，Lemma 就好像是日后庞大帝国的第一块砖。我们会一无反顾。当写这篇文章时，我把音乐声开到了最大，还喝了一点酒，以此来麻痹我那挑刺的神经回路——因为我曾经无数次体会到，当我的热情消散时，笔尖所有的激情都会烟消云散。</p>
-
-        <p>人们赋予 AI 至高无上的意义，将各种问题的解决都寄托于它。整个社会弥漫着<em>弥赛亚主义</em>——人们渴望一个救世主，或是为当下的妥协寻找借口。上上一代人铸造了我们所处的时代，这是一个并不美好的世界，他们也没有继续做贡献，而是在上面撒尿，让我们处理这个烂摊子。</p>
-
-        <p>或许很多开发者就是被这么鼓动起来的，既是为了理想，也是为了现实压力。</p>
-
-        <p>科技不会被那些还在为空调政策而争吵的政客所影响，它可以在一个相对封闭的环境中快速推进，甚至有时不会受到资源太少的限制。AI 的到来，使得资源的诅咒在某些时候真的可以实现。</p>
-
-        <p>回到最开始的话题——总的来说，"AI 教育"是一片广袤的海洋，我们不在红海的海面上厮杀，而是制造潜水艇进入马里亚纳海沟。我们会改变未来的教育方式，接着我们会重新定义它。更别忘了，这只是开胃菜。</p>
-
-        <p style="margin-top:36px;font-family:var(--serif);font-size:22px;font-style:italic;color:var(--ink);text-align:center">驰骋千里，世界尽在脚下，这里是 Lemma。</p>
-
-        <p class="sig">Ceaser Zhao<span>Co-founder, Lemma AI</span></p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="sr film" id="film">
-    <div class="wrap wrap--wide">
-      <div class="film__head">
-        <p class="k">短片</p>
+  <!-- ── 02 学习空间 ───────────────────────────────────────────────── -->
+  <section class="sec story" id="space">
+    <div class="wrap">
+      <div class="sec__head sec__head--center" data-reveal>
+        <h2>学习空间的设计，是为了将离散的信息组合为连续的实时交互环境。</h2>
+        <p class="story__prompt">
+          在两个月内达到西语 B1 水平？
+        </p>
+      </div>
+
+      <div class="story__grid">
+        <div class="story__steps">
+          <div class="story__step" data-reveal>
+            <span class="story__time">23:47</span>
+            <h3>描述任务。</h3>
+            <p>一句话就够。</p>
+          </div>
+          <div class="story__step" data-reveal>
+            <span class="story__time">23:48 — 07:12</span>
+            <h3>它开始工作。看不看，由你。</h3>
+            <p>它检索学术信源、阅读文献、编写并运行代码、起草文稿——执行计划与进度实时可见，任何设备。</p>
+          </div>
+          <div class="story__step" data-reveal>
+            <span class="story__time">07:12</span>
+            <h3>收取交付物。</h3>
+            <p>一份真实的文件：报告、数据、图表、LaTeX 手稿。归你保存、引用、继续使用。</p>
+          </div>
+        </div>
+
+        <div class="story__media" aria-hidden="true">
+          <div class="ph">
+            <span class="ph__tag"><b>整夜运行</b>线程视图 · 截图待补</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 03—06 特性 ────────────────────────────────────────────────── -->
+  <section class="sec sec--tight" id="philosophy">
+    <div class="wrap">
+
+      <div class="feature" data-reveal>
+        <div class="feature__text">
+          <h2>AI Native 设计哲学</h2>
+          <p>输入：我想学习抽象代数和群论；然后你就等着看好戏吧。</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph ph--blue">
+            <span class="ph__tag"><b>智能体会话</b>截图待补</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--flip" data-reveal>
+        <div class="feature__text">
+          <h2>千人千面的课程</h2>
+          <p>最先进的用户画像设计，如果你感觉学习的过程中 Agent 故意给你使绊子，那你的感觉对了。</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph ph--brown">
+            <span class="ph__tag"><b>课程画布</b>截图待补</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature" data-reveal>
+        <div class="feature__text">
+          <h2>疯狂的学习空间</h2>
+          <p>集齐你的所有目标和资料，在这里，创建新线程，探索新领域，或者是挑战高难度的考试。</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph ph--green">
+            <span class="ph__tag"><b>画布与智能体</b>截图待补</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--flip" data-reveal>
+        <div class="feature__text">
+          <h2>长期主义</h2>
+          <p>慢下来，然后等待奇迹发生。</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph">
+            <span class="ph__tag"><b>训练过程</b>截图待补</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── 短片 ──────────────────────────────────────────────────────── -->
+  <section class="film" id="film">
+    <div class="wrap">
+      <div class="film__head" data-reveal>
         <h2>看它动起来。</h2>
+        <span class="film__dur">00:24 · 杭州，2026</span>
       </div>
-      <div class="film__frame" data-film>
+      <div class="film__frame" data-film data-reveal>
         <video class="film__video" poster="../assets/video/lemma-film-poster.jpg" data-src="../assets/video/lemma-film.mp4"
-               muted loop playsinline preload="none" aria-label="Lemma AI 短片。24 秒，默认静音。"></video>
+               muted loop playsinline preload="none" aria-label="Lemma AI 短片，24 秒，默认静音"></video>
         <button class="film__sound" type="button" data-film-sound aria-pressed="false" data-label-off="声音关" data-label-on="声音开">
           <svg class="ico-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M11 5 6.5 9H3v6h3.5L11 19V5Z"/><path d="M16 9.5 21 15"/><path d="M21 9.5 16 15"/>
@@ -270,120 +312,143 @@
       </div>
       <p class="film__meta">
         <span>Lemma AI · 短片</span>
-        <span><b>00:24</b> · 杭州，2026</span>
+        <span>杭州，2026</span>
       </p>
     </div>
   </section>
 
-  <section class="sr facts" id="facts">
-    <div class="wrap" style="max-width:var(--max-wide)">
-      <p class="k" style="text-align:center">了解更多</p>
-      <h2 style="text-align:center">关于 Lemma</h2>
-      <dl>
-        <div class="row">
-          <dt>创始人</dt>
-          <dd>Ceaser Zhao、Yikai Sun。2026 年于杭州相识。</dd>
-        </div>
-        <div class="row">
-          <dt>这是什么</dt>
-          <dd>面向终生学习者的学习平台。我们将 AI 作为手段而非目的，让用户自己输出完整的思维链条。</dd>
-        </div>
-        <div class="row">
-          <dt>使命</dt>
-          <dd>为人类的新纪元搭建学习基础设施。</dd>
-        </div>
-        <div class="row">
-          <dt>开源</dt>
-          <dd>核心代码已在 <a href="https://github.com/Lemma-AI-Projects/lemma-ai/tree/main" target="_blank" rel="noopener">GitHub</a> 开源，欢迎开发者、研究者参与共建。</dd>
-        </div>
-        <div class="row">
-          <dt>社群</dt>
-          <dd><a href="https://discord.gg/dCyxYCPng" target="_blank" rel="noopener">Discord 社群</a> · 由 Oasis AI Lab 托管</dd>
-        </div>
-        <div class="row">
-          <dt>联系</dt>
-          <dd><a href="mailto:zhaoceaser@gmail.com">zhaoceaser@gmail.com</a></dd>
-        </div>
-      </dl>
-    </div>
-  </section>
+  <!-- ── 创始人来信 ────────────────────────────────────────────────── -->
+  <section class="sec letter" id="letter">
+    <div class="wrap">
+      <div class="letter__inner" data-reveal>
+        <h2>一封来自 Ceaser 的信</h2>
+        <p class="letter__meta">杭州 · 2026</p>
 
-  <section class="sr waitlist slab" id="waitlist" style="padding:var(--pad-act) 0 150px">
-    <div class="wrap" style="text-align:center">
-      <p class="k">早期访问</p>
-      <h2>申请早期访问</h2>
-      <p>首批内测席位有限，每一份申请我们都会认真阅读。</p>
-      <div class="waitlist-card">
-        <iframe src="https://tally.so/embed/7RAYJ9?alignLeft=1&hideTitle=1&hideFooter=1&transparentBackground=1" frameborder="0" marginheight="0" marginwidth="0" title="Lemma 早期访问申请表" loading="lazy"></iframe>
-        <p class="waitlist-alt">更喜欢邮件？也可以直接写给我们：<a href="mailto:zhaoceaser@gmail.com">zhaoceaser@gmail.com</a></p>
+        <div class="letter__body">
+          <p><em>为什么是 Lemma？</em></p>
+
+          <p>市面上没有一款真正的 AI 学习工具，目前所有的工具都只是充满噱头的 AI 动物园狒狒观赏模拟器。他们用 AI 生成一堆 slop，再大张旗鼓地吹嘘。</p>
+
+          <p>现在的所有产品都是将能力上限绑定到底层模型开发周期，且上限极低的空壳子。他们宣称「事实证明，AI 能比人类老师教得更好」，企图用这个暗示让用户进行先入为主的判断，然后再用 AI 的生成能力生成他们所谓的「课程」。</p>
+
+          <p>我们需要先搞明白一件事——「AI + 学习」这个市场是如何出现的？它是一个延续性创新，还是一个类似从马车到福特汽车的开创式和破坏性的创新？事实上，当 2022 年末 ChatGPT 问世时，就有人觉得这个东西会改变整个教育行业。那为什么过了将近四年，依然没有一个海啸式的产品呢？</p>
+
+          <p>我们把视角拉回以前：一个产品的诞生需要基础设施的支撑，现在也一样。我们需要等待基础模型的能力和算力的成本到达一定的阈值。而现在，相关的研究已经为我们找到了新方向：AI 只是手段，不是目的。别的 AI 学习工具只是套了一层皮，而我们是要真正在 AI-native 设计哲学的赋能下，让 Lemma 的学习效果做到世界一流。</p>
+
+          <p>关于创始团队的两个人：我们（Ceaser Zhao 和 Yikai Sun）在杭州的马拉松第一次线下见面，我们很快就熟了，因为我们有非常多的共同点——并非单纯的兴趣爱好，而是心智模型、个人经历以及价值观。我们在回廊上谈论我们的人生故事，最艰难的阶段，以及做过的选择。我的合伙人觉得我们做这些事是因为没有退路，但我很清楚：这是错误的。我们之所以做这些，是因为这本就是我们一直的渴望，即使我们现在都痛苦不已。</p>
+
+          <p>我无法把希望寄托在命运和 Spotify 上。朦胧的 sweater weather 让人沉沦，Goo Goo Dolls 的扫弦每次都会穿过心里最深的防线。你会想起和朋友在山谷中畅想未来的美好往事，或是一个人走在金秋的街上——但当音乐停止，一切都会倒退回去。<em>我们必须行动。</em></p>
+
+          <p>于是我加入了 Lemma，仿佛是命运在召唤。这个项目我是如此喜欢，Lemma 就好像是日后庞大帝国的第一块砖。我们会义无反顾。当写这篇文章时，我把音乐声开到了最大，还喝了一点酒，以此来麻痹我那挑刺的神经回路——因为我曾经无数次体会到，当我的热情消散时，笔尖所有的激情都会烟消云散。</p>
+
+          <p>人们赋予 AI 至高无上的意义，将各种问题的解决都寄托于它。整个社会弥漫着<em>弥赛亚主义</em>——人们渴望一个救世主，或是为当下的妥协寻找借口。上上一代人铸造了我们所处的时代，这是一个并不美好的世界，他们也没有继续做贡献，而是在上面撒尿，让我们处理这个烂摊子。</p>
+
+          <p>或许很多开发者就是被这么鼓动起来的，既是为了理想，也是为了现实压力。</p>
+
+          <p>科技不会被那些还在为空调政策而争吵的政客所影响，它可以在一个相对封闭的环境中快速推进，甚至有时不会受到资源太少的限制。AI 的到来，使得资源的诅咒在某些时候真的可以实现。</p>
+
+          <p>回到最开始的话题——总的来说，「AI 教育」是一片广袤的海洋，我们不在红海的海面上厮杀，而是制造潜水艇进入马里亚纳海沟。我们会改变未来的教育方式，接着我们会重新定义它。更别忘了，这只是开胃菜。</p>
+
+          <p class="letter__close">驰骋千里，世界尽在脚下，这里是 Lemma。</p>
+
+          <p class="letter__sig"><b>Ceaser Zhao</b> 联合创始人，Lemma AI</p>
+        </div>
+
+        <p class="letter__more">
+          <a href="../whylemma/?lang=zh">阅读完整的论证与论据 <span aria-hidden="true">↗</span></a>
+        </p>
       </div>
     </div>
   </section>
 
-  <section class="sr hiring" id="hiring" style="padding:var(--pad-act) 0">
-    <div class="wrap" style="text-align:center">
-      <p class="k">加入我们</p>
-      <h2>我们在招聘</h2>
-      <p>没有命中注定这一说——<br>因为你现在就可以加入。</p>
-      <a class="pill" href="mailto:zhaoceaser@gmail.com?subject=Lemma%20Hiring">了解角色</a>
+  <!-- ── 使命陈述 ──────────────────────────────────────────────────── -->
+  <!-- ── 早期访问 ──────────────────────────────────────────────────── -->
+  <section class="sec access" id="access">
+    <div class="wrap">
+      <div class="access__head" data-reveal>
+        <h2>申请早期访问</h2>
+        <p class="sec__lead">首批名额是刻意留少的——每一份回答我们都会读。</p>
+      </div>
+      <div class="access__card" data-reveal>
+        <iframe src="https://tally.so/embed/7RAYJ9?alignLeft=1&hideTitle=1&hideFooter=1&transparentBackground=1"
+                title="Lemma 早期访问申请表" loading="lazy"
+                frameborder="0" marginheight="0" marginwidth="0"></iframe>
+      </div>
+        <p class="access__alt">表单没显示？<a href="https://tally.so/r/7RAYJ9" target="_blank" rel="noopener">在新标签页打开</a>，或直接写信到 <a href="mailto:zhaoceaser@gmail.com?subject=Lemma%20early%20access">zhaoceaser@gmail.com</a>。</p>
     </div>
   </section>
 
-  <section class="sr community" id="community">
-    <div class="wrap" style="text-align:center;max-width:760px">
-      <p class="k">社群</p>
-      <h2>和我们在 Discord 见</h2>
-      <p>这里有早期用户、贡献者、研究者——<br>以及所有相信「学习可以重新被设计」的人。</p>
-      <div class="links">
-        <a class="pill" href="https://discord.gg/dCyxYCPng" target="_blank" rel="noopener">加入 Discord</a>
-        <a class="pill pill--ghost" href="https://github.com/Oasis-AI-Lab" target="_blank" rel="noopener">GitHub · Oasis AI Lab</a>
+  <section class="statement" id="start">
+    <div class="wrap">
+      <div class="statement__grid">
+        <div data-reveal>
+          <p class="statement__text">
+            Lemma AI 致力于为未来的教育和人机交互提供基础设施，并培养能够承担将人类未来扭转至乐观局面的责任的<span class="em">Polymath</span>。
+          </p>
+          <div class="statement__cta">
+            <a class="statement__join" href="mailto:zhaoceaser@gmail.com?subject=加入%20Lemma">加入我们 <span aria-hidden="true">↗</span></a>
+            <span class="statement__aside">（你不配）</span>
+          </div>
+        </div>
+        <figure class="statement__media" data-reveal style="--i:1">
+          <img class="statement__pic"
+               src="../assets/images/mountain-1400.jpg"
+               srcset="../assets/images/mountain-800.jpg 800w, ../assets/images/mountain-1400.jpg 1400w"
+               sizes="(max-width: 900px) 92vw, 40vw"
+               width="1400" height="1867" loading="lazy" decoding="async"
+               alt="毕棚沟上方的雪山，2026 年 11 月由 Ceaser 拍摄">
+          <figcaption class="statement__cap">2026.11.11 · Ceaser 于毕棚沟拍摄</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site sr" style="position:relative;overflow:hidden">
-  <div class="aurora" aria-hidden="true">
-    <svg viewBox="0 0 1271 599" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="lvag" x1="0" y1="1" x2="0" y2="0">
-          <stop offset="0"    stop-color="#0A0A0B" stop-opacity=".38"/>
-          <stop offset=".35"  stop-color="#0A0A0B" stop-opacity=".20"/>
-          <stop offset=".65"  stop-color="#0A0A0B" stop-opacity=".08"/>
-          <stop offset="1"    stop-color="#FFFFFF" stop-opacity="0"/>
-        </linearGradient>
-        <filter id="lvab" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="28"/>
-        </filter>
-      </defs>
-      <g filter="url(#lvab)"><rect x="0.0"   y="299.5" width="142.1" height="299.5" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="115.5" y="227.1" width="142.1" height="371.9" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="231.1" y="159.0" width="142.1" height="440.0" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="346.6" y="96.2"  width="142.1" height="502.8" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="462.2" y="40.7"  width="142.1" height="558.3" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="577.7" y="0.0"   width="142.1" height="599.0" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="693.3" y="40.7"  width="142.1" height="558.3" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="808.8" y="96.2"  width="142.1" height="502.8" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="924.4" y="159.0" width="142.1" height="440.0" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="1039.9" y="227.1" width="142.1" height="371.9" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="1155.4" y="299.5" width="142.1" height="299.5" fill="url(#lvag)"/></g>
-    </svg>
-  </div>
+<!-- ── 页脚 ────────────────────────────────────────────────────────── -->
+<footer class="site-foot">
   <div class="wrap">
-    <p class="legal">© 2026 Lemma AI · 杭州</p>
-    <nav style="display:flex;gap:6px;flex-wrap:wrap">
-      <a href="#idea">理念</a>
-      <a href="#building">产品</a>
-      <a href="#letter">创始人信</a>
-      <a href="#film">短片</a>
-      <a href="#facts">关于</a>
-      <a href="#community">社区</a>
-      <a href="../" lang="en">English</a>
-    </nav>
+    <div class="site-foot__in">
+      <div class="site-foot__brand">
+        <a class="brand" href="#top">
+          <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true">
+            <path d="M 16 90 L 64 10"/><path d="M 16 90 L 90 90"/>
+          </svg>
+          Lemma AI
+        </a>
+        <p>为全年龄段打造的 AI Native 学习引擎。杭州。</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>平台</h4>
+        <a href="#built">它做什么</a>
+        <a href="#space">学习空间</a>
+        <a href="#philosophy">设计哲学</a>
+      </div>
+
+      <div class="foot-col">
+        <h4>公司</h4>
+        <a href="../whylemma/?lang=zh">为什么是 Lemma</a>
+        <a href="#access">早期访问</a>
+        <a href="#letter">创始人来信</a>
+        <a href="mailto:zhaoceaser@gmail.com?subject=Lemma%20招聘">招聘</a>
+      </div>
+
+      <div class="foot-col">
+        <h4>其他</h4>
+        <a href="https://discord.gg/dCyxYCPng" target="_blank" rel="noopener">Discord</a>
+        <a href="https://github.com/Lemma-AI-Projects/lemma-ai/tree/main" target="_blank" rel="noopener">GitHub</a>
+        <a href="../" hreflang="en" lang="en">English</a>
+      </div>
+    </div>
+
+    <div class="site-foot__base">
+      <span>© 2026 Lemma AI</span>
+      <span>开源 · AI 是手段，不是目的</span>
+    </div>
   </div>
 </footer>
 
-<script src="../assets/js/lemma-web.js" defer></script>
+<script src="../assets/js/lemma-v2.js" defer></script>
 </body>
 </html>

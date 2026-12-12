@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lemma 官网重构 · 黑白视觉与交互规范 v1.0</title>
+<title>Lemma 官网视觉规范 v1.0（已归档）· 现行 v2 见 assets/css/lemma-v2.css</title>
 <meta name="description" content="Lemma AI 官网重构指导：参照 LearnVector 视觉语言，转为黑白配色的完整设计令牌、组件代码与迁移清单。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* ════════════════════════════════════════════════════════════════════
    LEMMA WEB SYSTEM v1.0 — MONOCHROME  (Starter Template)
@@ -45,7 +45,7 @@
   --grain:.055;
 
   /* 字体 */
-  --serif:"Newsreader",Georgia,"Songti SC","Source Han Serif SC",serif;
+  --serif:"Source Serif 4","Tiempos Text","Source Serif 4",Georgia,"Songti SC","Source Han Serif SC",serif;
   --sans:"Inter","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 
@@ -379,6 +379,11 @@ footer.docfoot{border-top:1px solid var(--hair-2);padding:40px 0 0;color:var(--m
 </style>
 </head>
 <body>
+<div style="position:relative;z-index:999;background:#111;color:#EDEDEF;font:14px/1.6 system-ui,-apple-system,'PingFang SC',sans-serif;padding:14px 20px;text-align:center">
+  本页记录的是 <b>v1.0 黑白（浅色）体系</b>，仅作历史存档。2026 年 12 月重构后，全站已切换为深色 AI-native 视觉体系，
+  现行令牌与组件见 <a href="../assets/css/lemma-v2.css" style="color:#FF5A3C;text-decoration:underline">assets/css/lemma-v2.css</a>，
+  实际页面见 <a href="../" style="color:#FF5A3C;text-decoration:underline">首页</a> 与 <a href="../zh/" style="color:#FF5A3C;text-decoration:underline">中文站</a>。
+</div>
 
 <a class="skip" href="#doc">跳到正文</a>
 
@@ -484,7 +489,7 @@ footer.docfoot{border-top:1px solid var(--hair-2);padding:40px 0 0;color:var(--m
           <tr><td>窄阅读栏</td><td><code>--max:680px</code>，全站正文不超此宽</td><td>原样保留。680px 是「编辑感」的根源，别为了填满屏幕加宽</td></tr>
           <tr><td>零分割线</td><td>注释明写 <em>white, no lines</em>；章节之间只用 padding 分隔</td><td>继承并加强：连 1px 分割线都不许用，卡片边界只靠投影 + 极轻描边</td></tr>
           <tr><td>三档章节呼吸</td><td><code>--pad-act</code> / <code>--pad-interlude</code> / <code>--pad-compact</code>，clamp 响应式</td><td>原样继承，作为唯一的节奏控制器</td></tr>
-          <tr><td>衬线展示 + 无衬线正文</td><td><code>--serif</code> 用于 h1/h2/statement；<code>--sans</code> 用于正文</td><td>继承。Newsreader 替 Gramercy Display，Inter 替 Diatype（见第 05 章）</td></tr>
+          <tr><td>衬线展示 + 无衬线正文</td><td><code>--serif</code> 用于 h1/h2/statement；<code>--sans</code> 用于正文</td><td>继承。Source Serif 4 替 Gramercy Display，Inter 替 Diatype（见第 05 章）</td></tr>
           <tr><td>巨型字标 + 描边</td><td><code>font-size:clamp(44px,13vw,148px)</code> + <code>-webkit-text-stroke:.75px</code></td><td>原样继承。黑白场景下那 0.75px 描边是字重感的来源，不可删</td></tr>
           <tr><td>液态玻璃胶囊导航</td><td><code>backdrop-filter:blur(22px) saturate(1.4)</code> + inset 高光 + <code>::after</code> 斜向扫光</td><td>继承。<code>saturate</code> 在黑白场景无副作用，保留原值</td></tr>
           <tr><td>胶片颗粒</td><td>base64 <code>feTurbulence fractalNoise</code> SVG 铺在 <code>::before</code>，<code>opacity:.55</code></td><td><strong>升格为核心手段</strong>。去掉颜色后，它是唯一能制造「材质」的东西</td></tr>
@@ -663,7 +668,7 @@ footer.docfoot{border-top:1px solid var(--hair-2);padding:40px 0 0;color:var(--m
       <table class="tbl">
         <thead><tr><th>角色</th><th>参照站</th><th>Lemma 用</th><th>理由</th></tr></thead>
         <tbody>
-          <tr><td>展示衬线</td><td>ABC Gramercy Display</td><td><strong>Newsreader</strong>（免费）</td><td>同为高对比编辑体，带 optical sizing。若有预算可直购 Gramercy 替换 <code>--serif</code> 首选项，其余代码零改动</td></tr>
+          <tr><td>展示衬线</td><td>ABC Gramercy Display</td><td><strong>Source Serif 4</strong>（免费）</td><td>同为高对比编辑体，带 optical sizing。若有预算可直购 Gramercy 替换 <code>--serif</code> 首选项，其余代码零改动</td></tr>
           <tr><td>正文无衬线</td><td>ABC Diatype</td><td><strong>Inter</strong>（现有 Geist 可沿用）</td><td>中性 grotesque，中英混排稳。Geist 与 Inter 视觉差极小</td></tr>
           <tr><td>中文衬线</td><td>—</td><td><strong>Source Han Serif SC</strong></td><td>展示标题的中文必须走衬线，否则黑白页面的编辑感全丢</td></tr>
           <tr><td>等宽</td><td>—</td><td><strong>JetBrains Mono</strong></td><td>仅用于代码、版本号、机器感标签</td></tr>
@@ -1020,7 +1025,7 @@ window.addEventListener(<span class="c-str">'scroll'</span>, function(){
 <pre><code>assets/
   css/lemma-web.css        <span class="c-cm"># 令牌 + 组件（第 1–10 段，全站共用）</span>
   js/site.js               <span class="c-cm"># IntersectionObserver 揭示 + hero 视差，约 60 行</span>
-  fonts/                   <span class="c-cm"># 若自托管 Newsreader / Inter</span>
+  fonts/                   <span class="c-cm"># 若自托管 Source Serif 4 / Inter</span>
 index.html
 whylemma/index.html
 careers.html</code></pre>

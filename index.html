@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lemma AI — A learning platform for lifelong learners</title>
-<meta name="description" content="Lemma AI is a learning platform for lifelong learners. We treat AI as a means, never an end — so every learner builds the complete chain of their own thinking.">
-<meta name="theme-color" content="#FFFFFF">
+<title>Lemma AI — An AI-native learning engine</title>
+<meta name="description" content="Lemma AI is an AI-native learning engine built for every age. Leave a question, close the laptop, and come back to finished work you can mark up. Traceable to every action, running on its own cloud host.">
+<meta name="theme-color" content="#08080A">
 <link rel="canonical" href="https://lemma-ai-projects.github.io/">
 <link rel="alternate" hreflang="en" href="https://lemma-ai-projects.github.io/">
 <link rel="alternate" hreflang="zh-CN" href="https://lemma-ai-projects.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://lemma-ai-projects.github.io/">
-<meta property="og:title" content="Lemma AI — A learning platform for lifelong learners">
-<meta property="og:description" content="Ride far — the world at your feet. This is Lemma.">
+<meta property="og:title" content="Lemma AI — An AI-native learning engine">
+<meta property="og:description" content="Built for every age. Leave a question, close the laptop — hours later, finished work.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
@@ -19,242 +19,281 @@
 <link rel="icon" type="image/png" href="assets/logos/lemma-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/lemma-web.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/lemma-v2.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Lemma AI","url":"https://lemma-ai-projects.github.io/","logo":"https://lemma-ai-projects.github.io/assets/logos/lemma-mark.png","description":"A learning platform for lifelong learners","foundingDate":"2026","founders":[{"@type":"Person","name":"Ceaser Zhao"},{"@type":"Person","name":"Yikai Sun"}],"address":{"@type":"PostalAddress","addressLocality":"Hangzhou","addressCountry":"CN"},"sameAs":["https://discord.gg/dCyxYCPng","https://github.com/Lemma-AI-Projects/lemma-ai","https://github.com/Oasis-AI-Lab"]}
+{"@context":"https://schema.org","@type":"Organization","name":"Lemma AI","url":"https://lemma-ai-projects.github.io/","logo":"https://lemma-ai-projects.github.io/assets/logos/lemma-mark.png","description":"An AI-native learning engine built for every age","foundingDate":"2026","founders":[{"@type":"Person","name":"Ceaser Zhao"},{"@type":"Person","name":"Yikai Sun"}],"address":{"@type":"PostalAddress","addressLocality":"Hangzhou","addressCountry":"CN"},"sameAs":["https://discord.gg/dCyxYCPng","https://github.com/Lemma-AI-Projects/lemma-ai","https://github.com/Oasis-AI-Lab"]}
 </script>
 </head>
 <body>
 
-<a class="skip" href="#idea">Skip to content</a>
+<a class="skip" href="#top">Skip to content</a>
 
-<header class="nav">
-  <div class="nav__in">
-    <a class="brand" href="#top">
-      <svg class="brand__mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="butt" aria-hidden="true">
-        <path d="M 18 82 L 60 14"/>
-        <path d="M 60 82 L 82 82"/>
+<!-- ── NAV ─────────────────────────────────────────────────────────── -->
+<header class="site-nav">
+  <div class="site-nav__in">
+    <a class="brand" href="#top" aria-label="Lemma AI — home">
+      <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true">
+        <path d="M 16 90 L 64 10"/><path d="M 16 90 L 90 90"/>
       </svg>
-      Lemma
+      Lemma AI
     </a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="#idea">The Idea</a>
-      <a href="#building">Building</a>
-      <a href="#letter">Letter</a>
-      <a href="#facts">About</a>
-      <a href="#community">Community</a>
-      <a class="lang" href="zh/" hreflang="zh-CN" lang="zh-CN">中文</a>
-      <a class="nav__cta" href="#waitlist">Request early access</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a class="nav-links__item" href="#built">Platform</a>
+      <a class="nav-links__item" href="#space">Learning space</a>
+      <a class="nav-links__item" href="#philosophy">Philosophy</a>
+      <a class="nav-links__item" href="#letter">Letter</a>
     </nav>
+    <div class="nav-actions">
+      <a class="lang-switch" href="zh/" hreflang="zh-CN" lang="zh-CN">中文</a>
+      <a class="btn btn--ghost btn--sm" href="mailto:zhaoceaser@gmail.com?subject=Lemma%20access">Log in</a>
+      <a class="btn btn--solid btn--sm" href="#access">Get started</a>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
-  <div class="stage">
-
-    <section class="hero" id="top">
-      <svg class="hero__mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" aria-hidden="true">
-        <path d="M 16 84 L 62 14"/>
-        <path d="M 60 84 L 84 84"/>
-      </svg>
-      <div class="wrap">
-        <h1 class="wordmark rise" style="animation-delay:.06s">Lemma</h1>
-        <p class="oneliner rise" style="animation-delay:.14s">
-          Ride far — the <span class="mark">world at your feet</span>. This is Lemma.
-        </p>
-        <div class="rise magnetic" style="animation-delay:.28s">
-          <a class="glassbtn glassbtn--lift" href="#waitlist">
-            <span class="glassbtn__title">Request early access</span>
-            <span class="glassbtn__circle" aria-hidden="true"></span>
-          </a>
-        </div>
-        <p class="hero__attr rise" style="animation-delay:.38s">A learning platform for lifelong learners</p>
+  <!-- ── HERO ──────────────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__in">
+      <h1 data-reveal style="--i:0">
+        <span class="hl">Lemma AI is an <span class="nb">AI-native</span> learning engine, built for every age.</span>
+      </h1>
+      <div class="hero__cta" data-reveal style="--i:2">
+        <span class="magnetic"><a class="btn btn--solid" href="#access">Get started</a></span>
+        <span class="magnetic"><a class="btn btn--ghost" href="#built">Lemma AI in action <span class="btn__arrow" aria-hidden="true">↗</span></a></span>
       </div>
-    </section>
-
-    <section class="sr mission isle grain" id="idea">
-      <div class="wrap">
-        <p class="k">Our Idea</p>
-        <h2>Our mission is to build the learning infrastructure for a new era of humanity</h2>
-        <p class="mission-quote">
-          We are building a learning platform for lifelong learners.
-          We treat <span class="mark">AI as a means, never an end</span> — so every learner
-          can produce a complete chain of their own thinking.
-        </p>
-        <p style="max-width:640px;margin:26px auto 0;font-size:var(--fs-text);line-height:1.7;color:var(--text)">
-          We hold to craftsmanship. Our first purpose is to advance AI education for humanity —
-          to bring the dividends of technology into real people's lives.
-        </p>
-        <p style="max-width:640px;margin:26px auto 0;font-size:var(--fs-text);line-height:1.7;color:var(--text)">
-          AI will indeed change education. But that only begins now.
-        </p>
-      </div>
-    </section>
-
-  </div>
-
-  <section class="sr founders" id="founders">
-    <div class="founders__head">
-      <p class="k">Founders</p>
-      <h2>The two of us</h2>
-    </div>
-    <div class="founders__list">
-
-      <div class="fpair">
-        <figure class="fpair__photo">
-          <img src="assets/founders/founder-ceaser.jpg" alt="Ceaser Zhao, co-founder of Lemma AI" loading="lazy" decoding="async" width="720" height="960">
-        </figure>
-        <div class="fpair__bio">
-          <p class="name">Ceaser Zhao</p>
-          <p class="role">Co-founder · Lemma AI</p>
-          <p class="text">Founder of Oasis Company and OITS — Oasis Institute of Technology &amp; Science — open organizations where much of the early thinking behind Lemma took shape. He believes we do this not because there is no way back, but because it is what we have always wanted.</p>
-          <div class="links">
-            <a href="https://github.com/Oasis-Company" target="_blank" rel="noopener">Oasis Company</a>
-            <a href="https://github.com/Oasis-Institute-of-Technology-Science" target="_blank" rel="noopener">OITS</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="fpair fpair--flip">
-        <div class="fpair__bio">
-          <p class="name">Yikai Sun</p>
-          <p class="role">Founder · Lemma AI</p>
-          <p class="text">Founder of Lemma AI. Ceaser's partner — they met in person at the Hangzhou marathon in 2026, and Lemma grew out of the conversation that followed.</p>
-          <div class="links">
-            <a href="https://github.com/Oasis-AI-Lab" target="_blank" rel="noopener">Oasis AI Lab</a>
-          </div>
-        </div>
-        <figure class="fpair__photo">
-          <img src="assets/founders/founder-yikai.jpg" alt="Yikai Sun, founder of Lemma AI" loading="lazy" decoding="async" width="720" height="960">
-        </figure>
-      </div>
-
     </div>
   </section>
 
-  <section class="sr building" id="building" style="background:var(--surface-2)">
+  <!-- ── 院校条 ───────────────────────────────────────────────────── -->
+  <section class="trust" aria-label="Universities our student collaborators come from">
     <div class="wrap">
-      <p class="k" style="text-align:center">The Platform</p>
-      <h2 style="text-align:center">A learning platform for lifelong learners</h2>
-      <p class="intro">Three commitments set Lemma apart from every tool on the market today.</p>
+      <div class="trust__head" data-reveal>
+        <span class="trust__label">Student collaborators from</span>
+        <span class="trust__rule" aria-hidden="true"></span>
+      </div>
+      <div class="mq" data-reveal style="--i:1">
+        <div class="mq__track">
+          <div class="mq__set">
+            <div class="mq__tile"><img src="assets/logos/mit.svg" alt="MIT" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/ox.png" alt="University of Oxford" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/cam.png" alt="University of Cambridge" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/harv.png" alt="Harvard University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/stan.png" alt="Stanford University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/berk.png" alt="UC Berkeley" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/calt.png" alt="Caltech" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/eth.png" alt="ETH Zürich" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/epfl.png" alt="EPFL" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/ic.png" alt="Imperial College London" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/ucl.png" alt="University College London" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/thu.png" alt="Tsinghua University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/pku.png" alt="Peking University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/nus.png" alt="National University of Singapore" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/utokyo.png" alt="University of Tokyo" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+          <div class="mq__set" aria-hidden="true">
+            <div class="mq__tile"><img src="assets/logos/mit.svg" alt="MIT" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/ox.png" alt="University of Oxford" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/cam.png" alt="University of Cambridge" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/harv.png" alt="Harvard University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/stan.png" alt="Stanford University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/berk.png" alt="UC Berkeley" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/calt.png" alt="Caltech" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/eth.png" alt="ETH Zürich" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/epfl.png" alt="EPFL" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/ic.png" alt="Imperial College London" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/ucl.png" alt="University College London" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/thu.png" alt="Tsinghua University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/pku.png" alt="Peking University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/nus.png" alt="National University of Singapore" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/utokyo.png" alt="University of Tokyo" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+        </div>
+      </div>
+      <div class="mq mq--rev" data-reveal style="--i:2">
+        <div class="mq__track">
+          <div class="mq__set">
+            <div class="mq__tile"><img src="assets/logos/uni/ntu.png" alt="Nanyang Technological University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/uoft.png" alt="University of Toronto" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/mcgill.png" alt="McGill University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/corn.png" alt="Cornell University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/penn.png" alt="University of Pennsylvania" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/jhu.png" alt="Johns Hopkins University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/uchi.png" alt="University of Chicago" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/melb.png" alt="University of Melbourne" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/syd.png" alt="University of Sydney" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/unsw.png" alt="UNSW Sydney" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/man.png" alt="University of Manchester" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/edin.png" alt="University of Edinburgh" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/hku.png" alt="The University of Hong Kong" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/kaist.png" alt="KAIST" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/fudan.png" alt="Fudan University" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+          <div class="mq__set" aria-hidden="true">
+            <div class="mq__tile"><img src="assets/logos/uni/ntu.png" alt="Nanyang Technological University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/uoft.png" alt="University of Toronto" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/mcgill.png" alt="McGill University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/corn.png" alt="Cornell University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/penn.png" alt="University of Pennsylvania" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/jhu.png" alt="Johns Hopkins University" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/uchi.png" alt="University of Chicago" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/melb.png" alt="University of Melbourne" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/syd.png" alt="University of Sydney" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/unsw.png" alt="UNSW Sydney" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/man.png" alt="University of Manchester" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/edin.png" alt="University of Edinburgh" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/hku.png" alt="The University of Hong Kong" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/kaist.png" alt="KAIST" loading="lazy" decoding="async" width="112" height="30"></div>
+            <div class="mq__tile"><img src="assets/logos/uni/fudan.png" alt="Fudan University" loading="lazy" decoding="async" width="112" height="30"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 01 BUILT FOR LIFELONG LEARNERS ────────────────────────────── -->
+  <section class="sec sec--panel" id="built">
+    <div class="wrap">
+      <div class="sec__head" data-reveal>
+        <h2>Built for lifelong learners</h2>
+        <p class="sec__lead">
+          Three things every other AI learning tool gets wrong — and what we did instead.
+        </p>
+      </div>
 
       <div class="trio">
-        <div class="paper tcard">
-          <div class="feature-icon">
-            <svg viewBox="0 0 150 120" fill="none" stroke="#0A0A0B" stroke-width="1.3" aria-hidden="true">
-              <circle cx="75" cy="22" r="9"/>
-              <circle cx="22" cy="62" r="6" fill="#0A0A0B" fill-opacity=".15" stroke="none"/>
-              <circle cx="128" cy="62" r="6" fill="#0A0A0B" fill-opacity=".15" stroke="none"/>
-              <circle cx="22" cy="98" r="6" fill="#0A0A0B" fill-opacity=".35" stroke="none"/>
-              <circle cx="128" cy="98" r="6" fill="#0A0A0B" fill-opacity=".35" stroke="none"/>
-              <circle cx="75" cy="56" r="7" fill="#0A0A0B" fill-opacity=".6" stroke="none"/>
-              <circle cx="75" cy="92" r="7" fill="#0A0A0B" stroke="none"/>
-              <path d="M75 31 L 75 49"/>
-              <path d="M75 63 L 75 85"/>
-              <path d="M27 65 L 68 58" stroke-dasharray="2 5"/>
-              <path d="M123 65 L 82 58" stroke-dasharray="2 5"/>
-              <path d="M28 92 L 68 91" stroke-dasharray="2 5"/>
-              <path d="M122 92 L 82 91" stroke-dasharray="2 5"/>
-            </svg>
+        <article class="tcard" data-reveal style="--i:0">
+          <h3>Unattended</h3>
+          <p>Leave a question. Close the laptop. Hours later, you get back a finished piece of research you can mark up directly.</p>
+          <div class="ph ph--blue" aria-hidden="true">
+            <span class="ph__tag"><b>Task run</b>screenshot pending</span>
           </div>
-          <span class="tag">Closed Loop</span>
-          <div class="tflip"><span>Study</span><span class="tarrow">→</span><span>Mastery</span></div>
-          <p>A complete loop — study, review, consolidate, think — so a learner can truly master any subject. We don't flatter you; we make sure you build the full chain of your own thinking. Learning is a means, not an end.</p>
-        </div>
+        </article>
 
-        <div class="paper tcard">
-          <div class="feature-icon">
-            <svg viewBox="0 0 150 120" fill="none" stroke="#0A0A0B" stroke-width="1.3" aria-hidden="true">
-              <rect x="20" y="14" width="110" height="92" rx="6"/>
-              <line x1="20" y1="34" x2="130" y2="34"/>
-              <line x1="20" y1="54" x2="130" y2="54"/>
-              <line x1="20" y1="74" x2="130" y2="74"/>
-              <line x1="20" y1="94" x2="130" y2="94"/>
-              <circle cx="38" cy="24" r="3" fill="#0A0A0B" fill-opacity=".7" stroke="none"/>
-              <circle cx="52" cy="24" r="3" fill="#0A0A0B" fill-opacity=".25" stroke="none"/>
-              <circle cx="66" cy="24" r="3" fill="#0A0A0B" fill-opacity=".25" stroke="none"/>
-              <line x1="34" y1="44" x2="86" y2="44"/>
-              <line x1="34" y1="64" x2="106" y2="64"/>
-              <line x1="34" y1="84" x2="76" y2="84"/>
-              <path d="M88 102 L 110 92 L 88 84" fill="#0A0A0B" fill-opacity=".85" stroke="none"/>
-            </svg>
+        <article class="tcard" data-reveal style="--i:1">
+          <h3>A traceable process</h3>
+          <p>Environment, commands, file diffs, literature searches — every action sits exactly where it happened. Replay the whole run, any time.</p>
+          <div class="ph ph--brown" aria-hidden="true">
+            <span class="ph__tag"><b>Run log</b>screenshot pending</span>
           </div>
-          <span class="tag">Your Space</span>
-          <div class="tflip"><span>Notes</span><span class="tarrow">→</span><span>Insight</span></div>
-          <p>A learning space that is yours. Keep any material and plan here, or brainstorm with an Agent on the canvas. A question jotted down today may be the key that opens the door tomorrow.</p>
-        </div>
+        </article>
 
-        <div class="paper tcard">
-          <div class="feature-icon">
-            <svg viewBox="0 0 150 120" fill="none" stroke="#0A0A0B" stroke-width="1.3" aria-hidden="true">
-              <circle cx="75" cy="38" r="20"/>
-              <path d="M75 28 v-6 M75 48 v6 M55 38 h-6 M95 38 h6"/>
-              <circle cx="75" cy="38" r="9" fill="#0A0A0B" fill-opacity=".18" stroke="none"/>
-              <path d="M75 58 v18"/>
-              <rect x="62" y="76" width="26" height="22" rx="4" fill="#0A0A0B" fill-opacity=".08"/>
-              <line x1="68" y1="84" x2="82" y2="84"/>
-              <line x1="68" y1="90" x2="78" y2="90"/>
-              <path d="M40 100 C 40 84, 50 76, 62 76"/>
-              <path d="M110 100 C 110 84, 100 76, 88 76"/>
-            </svg>
+        <article class="tcard" data-reveal style="--i:2">
+          <h3>Always-on cloud, three surfaces in sync</h3>
+          <p>The agent works on its own cloud host, awake for hours without pause. Web, phone and desktop show the same task, at the same moment.</p>
+          <div class="ph ph--green" aria-hidden="true">
+            <span class="ph__tag"><b>Cross-device</b>screenshot pending</span>
           </div>
-          <span class="tag">Mentor Agent</span>
-          <div class="tflip"><span>Tool</span><span class="tarrow">→</span><span>Mentor</span></div>
-          <p>A dedicated mentor agent — Lemma Hermes. It stays with you, guiding you step by step, and together you build a portrait of how you learn. Whatever difficulty you meet, Lemma Hermes will work it out with you.</p>
-        </div>
-      </div>
-
-      <p style="text-align:center;margin:48px auto 0;font-size:13.5px;color:var(--mut);letter-spacing:.05em">
-        Open source — our code is public on <a href="https://github.com/Lemma-AI-Projects/lemma-ai/tree/main" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">GitHub</a>
-      </p>
-    </div>
-  </section>
-
-  <section class="sr" id="letter" style="padding:var(--pad-compact) 0">
-    <div class="wrap" style="max-width:920px">
-      <p class="k" style="text-align:center">From Founder</p>
-      <h2>A message from Ceaser</h2>
-      <div class="sheet">
-        <p class="lede">Why Lemma?</p>
-
-        <p>There is no real AI learning tool on the market. Everything out there is a gimmick — an AI zoo where you pay to watch the baboons. They generate piles of slop with AI, then market it at full volume.</p>
-
-        <p>Every product today is a hollow shell whose ceiling is chained to the release cycle of a foundation model — and the ceiling is low. They announce, "as it turns out, AI can teach better than a human teacher," planting the conclusion before you've had a chance to think, and then serve the generation engine's output and call it a "course."</p>
-
-        <p>Let's get one thing straight first. How did the "AI + learning" market come to be? Is it a sustaining innovation — or a creative, disruptive one, like the leap from horse and carriage to the Ford? When ChatGPT arrived in late 2022, people said it would transform education. Almost four years later, why is there still no tidal wave of a product?</p>
-
-        <p>Zoom out, and the answer is infrastructure. A product can only exist when the ground beneath it is ready — and ours is no different. We had to wait until frontier-model capability and the cost of compute crossed a certain threshold. That time has come, and recent research has pointed us in a new direction: AI is the means, not the end. Other tools are just a layer of paint over a chatbot. We are building, under an AI-native design philosophy, learning outcomes that are genuinely world-class.</p>
-
-        <p>About the two of us. Ceaser Zhao and I met in person for the first time at the Hangzhou marathon, and we clicked immediately. Not over shared hobbies — over shared mental models, shared experience, shared values. We walked the corridors talking about our lives: the hardest stretches, the choices we made. My partner believes we do all of this because we have no way back. I know that's wrong. We do it because it is what we have always wanted — even though it hurts right now.</p>
-
-        <p>I cannot put my hope in fate, or in Spotify. Hazy <em>sweater weather</em> pulls you under; a Goo Goo Dolls strum cuts through every wall I have built. It brings back afternoons in the valley imagining the future with friends, or walking alone down an autumn street. But when the music stops, everything snaps back. <em>We have to act.</em></p>
-
-        <p>So I joined Lemma, as if something were calling. I love this project — Lemma is the first brick of what will one day be a much larger empire. We will not look back. I am writing this with the music turned all the way up and a drink in hand, to numb the overcritical circuits in my head — because I have learned, too many times, that when my passion cools, every drop of ink goes cold with it.</p>
-
-        <p>People assign AI a supreme meaning and place every hope of solving the world's problems upon it. Society is drunk on <em>messianism</em> — longing for a savior, or for an excuse to settle for what is. The generations before us built the era we live in. It is not a beautiful world, and they stopped contributing — they left us to clean up the mess.</p>
-
-        <p>Perhaps many developers were stirred the same way — by ideals, and by the pressure of reality alike.</p>
-
-        <p>Technology is not held hostage by politicians arguing over air-conditioning policy. It advances fast in relatively closed environments, and at times it is barely constrained by scarce resources at all. With AI, the curse of scarce resources can, in some moments, actually be lifted.</p>
-
-        <p>Back to where we started. "AI education" is a vast ocean. We are not fighting on the surface of the red sea — we are building a submarine for the Mariana Trench. We will change how education works, and then we will redefine it. And remember: this is only the appetizer.</p>
-
-        <p style="margin-top:36px;font-family:var(--serif);font-size:22px;font-style:italic;color:var(--ink);text-align:center">Ride far — the world at your feet. This is Lemma.</p>
-
-        <p class="sig">Ceaser Zhao<span>Co-founder, Lemma AI</span></p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="sr film" id="film">
-    <div class="wrap wrap--wide">
-      <div class="film__head">
-        <p class="k">The Film</p>
+  <!-- ── 02 LEARNING SPACE / TIMELINE ──────────────────────────────── -->
+  <section class="sec story" id="space">
+    <div class="wrap">
+      <div class="sec__head sec__head--center" data-reveal>
+        <h2>The learning space is designed to turn scattered information into one continuous, real-time environment.</h2>
+        <p class="story__prompt">
+          B1 Spanish in two months?
+        </p>
+      </div>
+
+      <div class="story__grid">
+        <div class="story__steps">
+          <div class="story__step" data-reveal>
+            <span class="story__time">23:47</span>
+            <h3>Describe the task.</h3>
+            <p>One sentence is enough.</p>
+          </div>
+          <div class="story__step" data-reveal>
+            <span class="story__time">23:48 — 07:12</span>
+            <h3>It starts working. Watch, or don't.</h3>
+            <p>It searches academic sources, reads papers, writes and runs code, drafts the manuscript — plan and progress visible in real time, on any device.</p>
+          </div>
+          <div class="story__step" data-reveal>
+            <span class="story__time">07:12</span>
+            <h3>Collect the deliverable.</h3>
+            <p>A real file: report, data, charts, LaTeX manuscript. Yours to keep, cite, and keep using.</p>
+          </div>
+        </div>
+
+        <div class="story__media" aria-hidden="true">
+          <div class="ph">
+            <span class="ph__tag"><b>Overnight run</b>thread view · screenshot pending</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 03–06 FEATURES ────────────────────────────────────────────── -->
+  <section class="sec sec--tight" id="philosophy">
+    <div class="wrap">
+
+      <div class="feature" data-reveal>
+        <div class="feature__text">
+          <h2>AI-native design philosophy</h2>
+          <p>Input: “I want to learn abstract algebra and group theory.” Then you sit back and watch the show.</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph ph--blue">
+            <span class="ph__tag"><b>Agent session</b>screenshot pending</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--flip" data-reveal>
+        <div class="feature__text">
+          <h2>Courses that fit one person</h2>
+          <p>The most advanced learner profile there is. If you feel the agent is deliberately tripping you up along the way — your feeling is correct.</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph ph--brown">
+            <span class="ph__tag"><b>Course canvas</b>screenshot pending</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature" data-reveal>
+        <div class="feature__text">
+          <h2>A wild learning space</h2>
+          <p>Gather every goal and every material you have. Here you start new threads, explore new fields, or take on an exam far above your level.</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph ph--green">
+            <span class="ph__tag"><b>Canvas + agent</b>screenshot pending</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--flip" data-reveal>
+        <div class="feature__text">
+          <h2>Long-termism</h2>
+          <p>Slow down, then wait for the miracle.</p>
+        </div>
+        <div class="feature__media" aria-hidden="true">
+          <div class="ph">
+            <span class="ph__tag"><b>Training run</b>screenshot pending</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── FILM ──────────────────────────────────────────────────────── -->
+  <section class="film" id="film">
+    <div class="wrap">
+      <div class="film__head" data-reveal>
         <h2>See it move.</h2>
+        <span class="film__dur">00:24 · Hangzhou, 2026</span>
       </div>
-      <div class="film__frame" data-film>
+      <div class="film__frame" data-film data-reveal>
         <video class="film__video" poster="assets/video/lemma-film-poster.jpg" data-src="assets/video/lemma-film.mp4"
                muted loop playsinline preload="none" aria-label="Lemma AI — a short film. 24 seconds, silent by default."></video>
         <button class="film__sound" type="button" data-film-sound aria-pressed="false" data-label-off="Sound off" data-label-on="Sound on">
@@ -275,120 +314,145 @@
       </div>
       <p class="film__meta">
         <span>Lemma AI · a short film</span>
-        <span><b>00:24</b> · Hangzhou, 2026</span>
+        <span>Hangzhou, 2026</span>
       </p>
     </div>
   </section>
 
-  <section class="sr facts" id="facts">
-    <div class="wrap" style="max-width:var(--max-wide)">
-      <p class="k" style="text-align:center">More About Us</p>
-      <h2 style="text-align:center">About Lemma</h2>
-      <dl>
-        <div class="row">
-          <dt>Founders</dt>
-          <dd>Ceaser Zhao and Yikai Sun. They met in Hangzhou, 2026.</dd>
-        </div>
-        <div class="row">
-          <dt>What it is</dt>
-          <dd>A learning platform for lifelong learners. AI as a means, never an end — every learner builds the complete chain of their own thinking.</dd>
-        </div>
-        <div class="row">
-          <dt>Mission</dt>
-          <dd>To build the learning infrastructure for a new era of humanity.</dd>
-        </div>
-        <div class="row">
-          <dt>Open Source</dt>
-          <dd>Core code is public on <a href="https://github.com/Lemma-AI-Projects/lemma-ai/tree/main" target="_blank" rel="noopener">GitHub</a>. Contributors and researchers are welcome.</dd>
-        </div>
-        <div class="row">
-          <dt>Community</dt>
-          <dd><a href="https://discord.gg/dCyxYCPng" target="_blank" rel="noopener">Discord</a> · hosted by Oasis AI Lab</dd>
-        </div>
-        <div class="row">
-          <dt>Contact</dt>
-          <dd><a href="mailto:zhaoceaser@gmail.com">zhaoceaser@gmail.com</a></dd>
-        </div>
-      </dl>
-    </div>
-  </section>
+  <!-- ── LETTER ────────────────────────────────────────────────────── -->
+  <section class="sec letter" id="letter">
+    <div class="wrap">
+      <div class="letter__inner" data-reveal>
+        <h2>A message from Ceaser</h2>
+        <p class="letter__meta">Hangzhou · 2026</p>
 
-  <section class="sr waitlist slab" id="waitlist" style="padding:var(--pad-act) 0 150px">
-    <div class="wrap" style="text-align:center">
-      <p class="k">Get Early Access</p>
-      <h2>Request early access</h2>
-      <p>The first cohort is small on purpose — we read every response.</p>
-      <div class="waitlist-card">
-        <iframe src="https://tally.so/embed/7RAYJ9?alignLeft=1&hideTitle=1&hideFooter=1&transparentBackground=1" frameborder="0" marginheight="0" marginwidth="0" title="Lemma early access application" loading="lazy"></iframe>
-        <p class="waitlist-alt">Prefer email? Write to us at <a href="mailto:zhaoceaser@gmail.com">zhaoceaser@gmail.com</a></p>
+        <div class="letter__body">
+          <p><em>Why Lemma?</em></p>
+
+          <p>There is no real AI learning tool on the market. Everything out there is a gimmick — an AI zoo where you pay to watch the baboons. They generate piles of slop with AI, then market it at full volume.</p>
+
+          <p>Every product today is a hollow shell whose ceiling is chained to the release cycle of a foundation model — and the ceiling is low. They announce, “as it turns out, AI can teach better than a human teacher,” planting the conclusion before you've had a chance to think, and then serve the generation engine's output and call it a “course.”</p>
+
+          <p>Let's get one thing straight first. How did the “AI + learning” market come to be? Is it a sustaining innovation — or a creative, disruptive one, like the leap from horse and carriage to the Ford? When ChatGPT arrived in late 2022, people said it would transform education. Almost four years later, why is there still no tidal wave of a product?</p>
+
+          <p>Zoom out, and the answer is infrastructure. A product can only exist when the ground beneath it is ready — and ours is no different. We had to wait until frontier-model capability and the cost of compute crossed a certain threshold. That time has come, and recent research has pointed us in a new direction: AI is the means, not the end. Other tools are just a layer of paint over a chatbot. We are building, under an AI-native design philosophy, learning outcomes that are genuinely world-class.</p>
+
+          <p>About the two of us. Ceaser Zhao and I met in person for the first time at the Hangzhou marathon, and we clicked immediately. Not over shared hobbies — over shared mental models, shared experience, shared values. We walked the corridors talking about our lives: the hardest stretches, the choices we made. My partner believes we do all of this because we have no way back. I know that's wrong. We do it because it is what we have always wanted — even though it hurts right now.</p>
+
+          <p>I cannot put my hope in fate, or in Spotify. Hazy <em>sweater weather</em> pulls you under; a Goo Goo Dolls strum cuts through every wall I have built. It brings back afternoons in the valley imagining the future with friends, or walking alone down an autumn street. But when the music stops, everything snaps back. <em>We have to act.</em></p>
+
+          <p>So I joined Lemma, as if something were calling. I love this project — Lemma is the first brick of what will one day be a much larger empire. We will not look back. I am writing this with the music turned all the way up and a drink in hand, to numb the overcritical circuits in my head — because I have learned, too many times, that when my passion cools, every drop of ink goes cold with it.</p>
+
+          <p>People assign AI a supreme meaning and place every hope of solving the world's problems upon it. Society is drunk on <em>messianism</em> — longing for a savior, or for an excuse to settle for what is. The generations before us built the era we live in. It is not a beautiful world, and they stopped contributing — they left us to clean up the mess.</p>
+
+          <p>Perhaps many developers were stirred the same way — by ideals, and by the pressure of reality alike.</p>
+
+          <p>Technology is not held hostage by politicians arguing over air-conditioning policy. It advances fast in relatively closed environments, and at times it is barely constrained by scarce resources at all. With AI, the curse of scarce resources can, in some moments, actually be lifted.</p>
+
+          <p>Back to where we started. “AI education” is a vast ocean. We are not fighting on the surface of the red sea — we are building a submarine for the Mariana Trench. We will change how education works, and then we will redefine it. And remember: this is only the appetizer.</p>
+
+          <p class="letter__close">Ride far — the world at your feet. This is Lemma.</p>
+
+          <p class="letter__sig"><b>Ceaser Zhao</b> Co-founder, Lemma AI</p>
+        </div>
+
+        <p class="letter__more">
+          <a href="whylemma/">Read the full argument, with sources <span aria-hidden="true">↗</span></a>
+        </p>
       </div>
     </div>
   </section>
 
-  <section class="sr hiring" id="hiring" style="padding:var(--pad-act) 0">
-    <div class="wrap" style="text-align:center">
-      <p class="k">Join Us</p>
-      <h2>We are hiring</h2>
-      <p>There is no such thing as fate —<br>because you can join right now.</p>
-      <a class="pill" href="mailto:zhaoceaser@gmail.com?subject=Lemma%20Hiring">Get in touch</a>
+  <!-- ── STATEMENT ─────────────────────────────────────────────────── -->
+  <!-- ── EARLY ACCESS ──────────────────────────────────────────────── -->
+  <section class="sec access" id="access">
+    <div class="wrap">
+      <div class="access__head" data-reveal>
+        <h2>Request early access</h2>
+        <p class="sec__lead">The first cohort is small on purpose — we read every answer.</p>
+      </div>
+      <div class="access__card" data-reveal>
+        <iframe src="https://tally.so/embed/7RAYJ9?alignLeft=1&hideTitle=1&hideFooter=1&transparentBackground=1"
+                title="Lemma early access application" loading="lazy"
+                frameborder="0" marginheight="0" marginwidth="0"></iframe>
+      </div>
+        <p class="access__alt">Form not loading? <a href="https://tally.so/r/7RAYJ9" target="_blank" rel="noopener">Open it in a new tab</a>, or write to <a href="mailto:zhaoceaser@gmail.com?subject=Lemma%20early%20access">zhaoceaser@gmail.com</a>.</p>
     </div>
   </section>
 
-  <section class="sr community" id="community">
-    <div class="wrap" style="text-align:center;max-width:760px">
-      <p class="k">Our Community</p>
-      <h2>Meet us on Discord</h2>
-      <p>Early users, contributors, researchers —<br>and everyone who believes learning deserves to be redesigned.</p>
-      <div class="links">
-        <a class="pill" href="https://discord.gg/dCyxYCPng" target="_blank" rel="noopener">Join Discord</a>
-        <a class="pill pill--ghost" href="https://github.com/Oasis-AI-Lab" target="_blank" rel="noopener">GitHub · Oasis AI Lab</a>
+  <section class="statement" id="start">
+    <div class="wrap">
+      <div class="statement__grid">
+        <div data-reveal>
+          <p class="statement__text">
+            Lemma AI exists to build the infrastructure for the education and human–computer
+            interaction of the future — and to raise the <span class="em">Polymaths</span> who can
+            carry the responsibility of turning humanity's future toward optimism.
+          </p>
+          <div class="statement__cta">
+            <a class="statement__join" href="mailto:zhaoceaser@gmail.com?subject=Join%20Lemma">Join us <span aria-hidden="true">↗</span></a>
+            <span class="statement__aside">(you're not qualified)</span>
+          </div>
+        </div>
+        <figure class="statement__media" data-reveal style="--i:1">
+          <img class="statement__pic"
+               src="assets/images/mountain-1400.jpg"
+               srcset="assets/images/mountain-800.jpg 800w, assets/images/mountain-1400.jpg 1400w"
+               sizes="(max-width: 900px) 92vw, 40vw"
+               width="1400" height="1867" loading="lazy" decoding="async"
+               alt="Snow-covered peaks above Bipenggou valley, shot in November 2026">
+          <figcaption class="statement__cap">2026.11.11 · shot by Ceaser, Bipenggou</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site sr" style="position:relative;overflow:hidden">
-  <div class="aurora" aria-hidden="true">
-    <svg viewBox="0 0 1271 599" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="lvag" x1="0" y1="1" x2="0" y2="0">
-          <stop offset="0"    stop-color="#0A0A0B" stop-opacity=".38"/>
-          <stop offset=".35"  stop-color="#0A0A0B" stop-opacity=".20"/>
-          <stop offset=".65"  stop-color="#0A0A0B" stop-opacity=".08"/>
-          <stop offset="1"    stop-color="#FFFFFF" stop-opacity="0"/>
-        </linearGradient>
-        <filter id="lvab" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="28"/>
-        </filter>
-      </defs>
-      <g filter="url(#lvab)"><rect x="0.0"   y="299.5" width="142.1" height="299.5" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="115.5" y="227.1" width="142.1" height="371.9" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="231.1" y="159.0" width="142.1" height="440.0" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="346.6" y="96.2"  width="142.1" height="502.8" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="462.2" y="40.7"  width="142.1" height="558.3" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="577.7" y="0.0"   width="142.1" height="599.0" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="693.3" y="40.7"  width="142.1" height="558.3" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="808.8" y="96.2"  width="142.1" height="502.8" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="924.4" y="159.0" width="142.1" height="440.0" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="1039.9" y="227.1" width="142.1" height="371.9" fill="url(#lvag)"/></g>
-      <g filter="url(#lvab)"><rect x="1155.4" y="299.5" width="142.1" height="299.5" fill="url(#lvag)"/></g>
-    </svg>
-  </div>
+<!-- ── FOOTER ──────────────────────────────────────────────────────── -->
+<footer class="site-foot">
   <div class="wrap">
-    <p class="legal">© 2026 Lemma AI · Hangzhou</p>
-    <nav style="display:flex;gap:6px;flex-wrap:wrap">
-      <a href="#idea">The Idea</a>
-      <a href="#building">Building</a>
-      <a href="#letter">Letter</a>
-      <a href="#film">Film</a>
-      <a href="#facts">About</a>
-      <a href="#community">Community</a>
-      <a href="zh/" lang="zh-CN">中文</a>
-    </nav>
+    <div class="site-foot__in">
+      <div class="site-foot__brand">
+        <a class="brand" href="#top">
+          <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true">
+            <path d="M 16 90 L 64 10"/><path d="M 16 90 L 90 90"/>
+          </svg>
+          Lemma AI
+        </a>
+        <p>An AI-native learning engine, built for every age. Hangzhou, China.</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>Platform</h4>
+        <a href="#built">What it does</a>
+        <a href="#space">Learning space</a>
+        <a href="#philosophy">Philosophy</a>
+      </div>
+
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="whylemma/">Why Lemma</a>
+        <a href="#access">Early access</a>
+        <a href="#letter">Founder's letter</a>
+        <a href="mailto:zhaoceaser@gmail.com?subject=Lemma%20Hiring">Careers</a>
+      </div>
+
+      <div class="foot-col">
+        <h4>Elsewhere</h4>
+        <a href="https://discord.gg/dCyxYCPng" target="_blank" rel="noopener">Discord</a>
+        <a href="https://github.com/Lemma-AI-Projects/lemma-ai/tree/main" target="_blank" rel="noopener">GitHub</a>
+        <a href="zh/" hreflang="zh-CN" lang="zh-CN">中文站</a>
+      </div>
+    </div>
+
+    <div class="site-foot__base">
+      <span>© 2026 Lemma AI</span>
+      <span>Open source · AI is a means, never an end</span>
+    </div>
   </div>
 </footer>
 
-<script src="assets/js/lemma-web.js" defer></script>
+<script src="assets/js/lemma-v2.js" defer></script>
 </body>
 </html>
